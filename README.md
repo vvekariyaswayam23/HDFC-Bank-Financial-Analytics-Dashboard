@@ -39,7 +39,8 @@ A consolidated view of key banking indicators and overall financial activity.
 - Deposit target achievement and regional performance
 - Transaction type distribution
 
-[View Dashboard Screenshot](screenshots/01-executive-overview.png)
+<img width="875" height="497" alt="Page 1" src="https://github.com/user-attachments/assets/a634baa5-e331-466c-a1d0-f010c5480a78" />
+
 
 ### 02 — Deposits vs Targets
 
@@ -50,7 +51,8 @@ A focused report for comparing deposit inflows against planned targets.
 - Zone-wise deposit performance
 - Branch-level target achievement
 
-[View Dashboard Screenshot](screenshots/02-deposits-vs-targets.png)
+<img width="874" height="494" alt="Page 2" src="https://github.com/user-attachments/assets/9e1f9c6c-8ec0-46c9-bf4b-267f16d85077" />
+
 
 ### 03 — Loan Portfolio
 
@@ -61,7 +63,8 @@ An analytical view of loan repayment activity and recorded outstanding balances.
 - Monthly repayment trends and loan product distribution
 - Regional outstanding balance analysis
 
-[View Dashboard Screenshot](screenshots/03-loan-portfolio.png)
+<img width="876" height="497" alt="Page 3" src="https://github.com/user-attachments/assets/46df2b61-6a07-4758-af3a-8f327c2ef204" />
+
 
 ### 04 — Branch Performance
 
@@ -73,7 +76,8 @@ A comparison of branch activity and deposit performance across the banking netwo
 - Regional branch distribution and zone-wise transactions
 - Branch performance leaderboard
 
-[View Dashboard Screenshot](screenshots/04-branch-performance.png)
+<img width="875" height="496" alt="Page 4" src="https://github.com/user-attachments/assets/167f9542-d5bf-4093-9fe0-b3489a207959" />
+
 
 ### 05 — Transaction Analytics
 
@@ -84,13 +88,14 @@ A detailed view of transaction volume, monetary value and digital banking activi
 - UPI, NEFT and RTGS transaction volumes
 - Transaction amount and average value by type
 
-[View Dashboard Screenshot](screenshots/05-transaction-analytics.png)
+<img width="872" height="496" alt="Page 5" src="https://github.com/user-attachments/assets/2733e688-ad10-45fb-bce6-6dd2afbed125" />
+
 
 ---
 
 ## Video Demonstration
 
-The walkthrough is intended to demonstrate dashboard navigation, interactive filters, KPI cards and the five reporting pages.
+
 
 [Watch Project Walkthrough](https://example.com/replace-with-video-link)
 
