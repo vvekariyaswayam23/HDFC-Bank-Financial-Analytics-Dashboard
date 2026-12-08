@@ -63,7 +63,8 @@ An analytical view of loan repayment activity and recorded outstanding balances.
 - Monthly repayment trends and loan product distribution
 - Regional outstanding balance analysis
 
-<img width="876" height="497" alt="Page 3" src="https://github.com/user-attachments/assets/46df2b61-6a07-4758-af3a-8f327c2ef204" />
+<img width="874" height="494" alt="Page 3" src="https://github.com/user-attachments/assets/a5ce1179-3544-450c-8021-259416e39581" />
+
 
 
 ### 04 — Branch Performance
